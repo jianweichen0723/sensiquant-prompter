@@ -1,4 +1,4 @@
-const cacheName='sensiquant-prompter-v1';
+const cacheName='sensiquant-prompter-v2';
 const root=self.registration.scope;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(cacheName);
